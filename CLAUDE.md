@@ -21,7 +21,7 @@ cLive is a Go CLI tool that automates terminal operations and displays them live
 
 ### Linting and Quality
 - `golangci-lint run --verbose ./...` - Run linter (exact CI command)
-- `mise install` - Install development tools (Go 1.24.3, golangci-lint 2.1.6)
+- `mise install` - Install development tools (Go, golangci-lint, goreleaser; versions in `mise.toml`)
 
 ### Application Usage
 - `./clive init` - Initialize a new clive.yml config file
@@ -63,7 +63,7 @@ cLive is a Go CLI tool that automates terminal operations and displays them live
 
 1. **Prerequisites**: Ensure ttyd (1.7.4+) is installed via `brew install ttyd`
 2. **Tool Management**: Uses mise for Go and tool versioning
-   - `mise install` - Install Go 1.24.3, golangci-lint 2.1.6, goreleaser 2.9.0
+   - `mise install` - Install Go, golangci-lint and goreleaser
    - Tool versions specified in `mise.toml`
 3. **Testing**: Uses testify framework with table-driven tests and custom mocks
 4. **Schema Validation**: `schema.json` provides IDE autocompletion for `clive.yml` files
