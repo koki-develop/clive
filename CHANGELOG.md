@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.18](https://github.com/koki-develop/clive/compare/v0.12.17...v0.12.18) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update Go to 1.27.4 and move Node 20 actions to Node 24 ([#225](https://github.com/koki-develop/clive/issues/225)) ([5cb7689](https://github.com/koki-develop/clive/commit/5cb7689adb3659a999dfb22dcaa3c3e16dccc779))
+
 ## [0.12.17](https://github.com/koki-develop/clive/compare/v0.12.16...v0.12.17) (2026-04-28)
 
 
